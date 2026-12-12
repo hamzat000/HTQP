@@ -1,0 +1,79 @@
+cff-version: 1.2.0
+message: "If you use HTQP, please cite it as below, and cite QuPath (and StarDist if you used that engine)."
+type: software
+title: "HTQP: High-Throughput, QuPath-based image analysis"
+abstract: >-
+  HTQP runs inside QuPath 0.7.0 to batch-analyse fluorescence and colour cell images, especially multi-well plates.
+  It detects nuclei using watershed, StarDist, or imported label masks. The tool counts cells, scores graded
+  positivity and two-marker combinations, gates proliferation markers, and tracks colonies. It outputs a results
+  table, plate workbook with edge correction, condition statistics, outlier flags, focus and saturation checks, QC
+  images, and per-cell text and FCS files.
+authors:
+  - family-names: "Turkistani"
+    given-names: "Hamza"
+    orcid: "https://orcid.org/0009-0000-0445-3865"
+version: "1.0.0"
+date-released: "2026-12-12"
+doi: "10.5281/zenodo.25105291"
+license: MIT
+url: "https://github.com/hamzaturkistani/HTQP"
+keywords:
+  - microscopy
+  - image analysis
+  - high-content screening
+  - QuPath
+  - cell counting
+  - nucleus segmentation
+  - multi-well plates
+  - StarDist
+references:
+  - type: article
+    title: "QuPath: Open source software for digital pathology image analysis"
+    authors:
+      - family-names: Bankhead
+        given-names: Peter
+      - family-names: Loughrey
+        given-names: Maurice B.
+      - family-names: Fernández
+        given-names: José A.
+      - family-names: Dombrowski
+        given-names: Yvonne
+      - family-names: McArt
+        given-names: Darragh G.
+      - family-names: Dunne
+        given-names: Philip D.
+      - family-names: McQuaid
+        given-names: Stephen
+      - family-names: Gray
+        given-names: Ronan T.
+      - family-names: Murray
+        given-names: Liam J.
+      - family-names: Coleman
+        given-names: Helen G.
+      - family-names: James
+        given-names: Jacqueline A.
+      - family-names: Salto-Tellez
+        given-names: Manuel
+      - family-names: Hamilton
+        given-names: Peter W.
+    journal: "Scientific Reports"
+    volume: 7
+    start: 16878
+    year: 2017
+    doi: "10.1038/s41598-017-17204-5"
+  - type: conference-paper
+    title: "Cell Detection with Star-Convex Polygons"
+    authors:
+      - family-names: Schmidt
+        given-names: Uwe
+      - family-names: Weigert
+        given-names: Martin
+      - family-names: Broaddus
+        given-names: Coleman
+      - family-names: Myers
+        given-names: Gene
+    collection-title: "Medical Image Computing and Computer Assisted Intervention (MICCAI 2018)"
+    start: 265
+    end: 273
+    year: 2018
+    doi: "10.1007/978-3-030-00934-2_30"

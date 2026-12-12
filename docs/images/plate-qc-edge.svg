@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 344" width="760" height="344" role="img" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<title>Plate QC and edge correction on a synthetic plate</title>
+<desc>Two 4 by 6 grids show nucleus counts. Each column is one condition with replicates in rows. Left: raw counts. Row A has about half the counts of rows B to D in every column (8 vs 16 up to 23 vs 46) and is shaded orange as a ROUT test outlier. Right: edge-corrected counts in an added sheet. Row A is close to others (16.4 vs 16 up to 45.5 vs 46). Row A remains shaded because Plate QC tests raw counts.</desc>
+<rect x="0" y="0" width="760" height="344" rx="12" fill="#ffffff"/>
+<text x="380" y="30" font-size="16" text-anchor="middle" fill="#1a1a1a">Each column = one condition, replicates down the rows</text>
+<text x="202" y="70" font-size="17" font-weight="bold" text-anchor="middle" fill="#1a1a1a">Raw counts, with Plate QC flags</text>
+<text x="77" y="100" font-size="16" text-anchor="middle" fill="#555555">1</text>
+<text x="127" y="100" font-size="16" text-anchor="middle" fill="#555555">2</text>
+<text x="177" y="100" font-size="16" text-anchor="middle" fill="#555555">3</text>
+<text x="227" y="100" font-size="16" text-anchor="middle" fill="#555555">4</text>
+<text x="277" y="100" font-size="16" text-anchor="middle" fill="#555555">5</text>
+<text x="327" y="100" font-size="16" text-anchor="middle" fill="#555555">6</text>
+<text x="38" y="134" font-size="16" text-anchor="middle" fill="#555555">A</text>
+<rect x="52" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="77" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">8</text>
+<rect x="102" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="127" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">11</text>
+<rect x="152" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="177" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">14</text>
+<rect x="202" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="227" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">17</text>
+<rect x="252" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="277" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">20</text>
+<rect x="302" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="327" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">23</text>
+<text x="38" y="170" font-size="16" text-anchor="middle" fill="#555555">B</text>
+<rect x="52" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="77" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">16</text>
+<rect x="102" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="127" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">22</text>
+<rect x="152" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="177" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">28</text>
+<rect x="202" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="227" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">34</text>
+<rect x="252" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="277" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">40</text>
+<rect x="302" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="327" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">46</text>
+<text x="38" y="206" font-size="16" text-anchor="middle" fill="#555555">C</text>
+<rect x="52" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="77" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">16</text>
+<rect x="102" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="127" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">22</text>
+<rect x="152" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="177" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">28</text>
+<rect x="202" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="227" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">34</text>
+<rect x="252" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="277" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">40</text>
+<rect x="302" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="327" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">46</text>
+<text x="38" y="242" font-size="16" text-anchor="middle" fill="#555555">D</text>
+<rect x="52" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="77" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">16</text>
+<rect x="102" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="127" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">22</text>
+<rect x="152" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="177" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">28</text>
+<rect x="202" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="227" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">34</text>
+<rect x="252" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="277" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">40</text>
+<rect x="302" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="327" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">46</text>
+<text x="202" y="280" font-size="15" text-anchor="middle" fill="#555555">Flags only: nothing is excluded</text>
+<text x="586" y="70" font-size="17" font-weight="bold" text-anchor="middle" fill="#1a1a1a">Corrected counts (added sheet)</text>
+<text x="461" y="100" font-size="16" text-anchor="middle" fill="#555555">1</text>
+<text x="511" y="100" font-size="16" text-anchor="middle" fill="#555555">2</text>
+<text x="561" y="100" font-size="16" text-anchor="middle" fill="#555555">3</text>
+<text x="611" y="100" font-size="16" text-anchor="middle" fill="#555555">4</text>
+<text x="661" y="100" font-size="16" text-anchor="middle" fill="#555555">5</text>
+<text x="711" y="100" font-size="16" text-anchor="middle" fill="#555555">6</text>
+<text x="422" y="134" font-size="16" text-anchor="middle" fill="#555555">A</text>
+<rect x="436" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="461" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">16.4</text>
+<rect x="486" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="511" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">22.3</text>
+<rect x="536" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="561" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">28.1</text>
+<rect x="586" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="611" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">33.9</text>
+<rect x="636" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="661" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">39.7</text>
+<rect x="686" y="110" width="50" height="36" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="711" y="134" font-size="16" text-anchor="middle" fill="#1a1a1a">45.5</text>
+<text x="422" y="170" font-size="16" text-anchor="middle" fill="#555555">B</text>
+<rect x="436" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="461" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">16</text>
+<rect x="486" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="511" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">22</text>
+<rect x="536" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="561" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">28</text>
+<rect x="586" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="611" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">34</text>
+<rect x="636" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="661" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">40</text>
+<rect x="686" y="146" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="711" y="170" font-size="16" text-anchor="middle" fill="#1a1a1a">46</text>
+<text x="422" y="206" font-size="16" text-anchor="middle" fill="#555555">C</text>
+<rect x="436" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="461" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">16</text>
+<rect x="486" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="511" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">22</text>
+<rect x="536" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="561" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">28</text>
+<rect x="586" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="611" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">34</text>
+<rect x="636" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="661" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">40</text>
+<rect x="686" y="182" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="711" y="206" font-size="16" text-anchor="middle" fill="#1a1a1a">46</text>
+<text x="422" y="242" font-size="16" text-anchor="middle" fill="#555555">D</text>
+<rect x="436" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="461" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">16</text>
+<rect x="486" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="511" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">22</text>
+<rect x="536" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="561" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">28</text>
+<rect x="586" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="611" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">34</text>
+<rect x="636" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="661" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">40</text>
+<rect x="686" y="218" width="50" height="36" rx="0" fill="#ffffff" stroke="#b9b9b9" stroke-width="1"/>
+<text x="711" y="242" font-size="16" text-anchor="middle" fill="#1a1a1a">46</text>
+<text x="586" y="280" font-size="15" text-anchor="middle" fill="#555555">Shading stays: Plate QC tests raw counts</text>
+<line x1="364" y1="182" x2="388" y2="182" stroke="#5a6472" stroke-width="2.2"/>
+<polygon points="398,182 387,175.4 387,188.6" fill="#5a6472"/>
+<rect x="24" y="307" width="26" height="20" rx="0" fill="#fcd5b4" stroke="#b9b9b9" stroke-width="1"/>
+<text x="60" y="322" font-size="16" fill="#1a1a1a">Outlier among its replicates (ROUT test: robust regression and outlier removal)</text>
+</svg>

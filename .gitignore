@@ -1,0 +1,93 @@
+# This repository holds documentation, licence, citation and changelog only. The program is published as a
+# release asset, never committed. Images, results and data never belong here: keep them out even by accident.
+
+# Images and microscopy formats
+*.tif
+*.tiff
+*.png
+# ...except the README's figures, which show synthetic images only
+!docs/images/*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.czi
+*.nd2
+*.lif
+*.lsm
+*.vsi
+*.ims
+*.oib
+*.oif
+*.svs
+*.ndpi
+*.scn
+*.mrxs
+*.qptiff
+*.ome.*
+*.zarr/
+
+# Instrument metadata and protocol files
+*.htd
+*.scanprotocol
+*.mlf
+*.mrf
+*.wpi
+*.wpp
+*.mes
+*.ppf
+Index*.xml
+MeasurementResult*.xml
+
+# Results and tables
+allChResults*/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.fcs
+*.qpdata
+*.qpproj
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.parquet
+*.feather
+*.pkl
+
+# Program files, archives and models (released as assets, not committed)
+*.exe
+*.dll
+*.msi
+*.zip
+*.7z
+*.tar
+*.gz
+*.jar
+*.pb
+*.onnx
+*.pt
+*.pth
+
+# Logs, crash reports, local settings
+*.log
+runLog_*
+hs_err_pid*
+replay_pid*
+*.dmp
+*.hprof
+.env
+*.pem
+*.pfx
+*.key
+identity.json
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store

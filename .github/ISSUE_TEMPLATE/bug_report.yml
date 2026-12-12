@@ -1,0 +1,87 @@
+name: Bug report
+description: Something in HTQP does not work as described in the User Guide
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem.
+
+        **Never attach unpublished images, results or data**, including crops or screenshots. Describe the
+        images (instrument, type, size, bit depth, channels) or provide a synthetic or published example.
+        Remove names, paths, and plate identifiers you do not want public from pasted text; run logs contain
+        folder paths.
+
+        Security problems: see SECURITY.md before you write the issue (keep the details short until they are fixed).
+  - type: input
+    id: version
+    attributes:
+      label: HTQP version
+      description: The Release row of your results, or the About window (for example 1.0.0).
+    validations:
+      required: true
+  - type: dropdown
+    id: analysis
+    attributes:
+      label: Analysis
+      options:
+        - Cell Detection
+        - Positive Cell Detection
+        - In Vivo Ki67/EdU
+        - Longitudinal Colony Tracking
+        - Not an analysis (setup, program window, installation)
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Detection engine
+      options:
+        - Watershed (built-in)
+        - StarDist
+        - Import label masks
+        - Not relevant
+  - type: input
+    id: naming
+    attributes:
+      label: File naming preset
+      description: As shown in the File naming row, for example "ImageXpress" or "Custom pattern".
+  - type: textarea
+    id: images
+    attributes:
+      label: Images (described, not attached)
+      description: Instrument, file format, image type (RGB or fluorescence), approximate size in pixels, bit depth, number of channels, z-planes or time points, how files are named (a made-up example of the pattern).
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: Include the exact error or Status text if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The choices you made in the setup windows, or attach your analysisConfig_*.json (it contains folder paths; edit them out if needed).
+  - type: textarea
+    id: log
+    attributes:
+      label: Run log excerpt
+      description: The relevant lines of runLog_*.txt (search for WARNING, ERROR or SKIPPED). Edit out paths you do not want public.
+      render: text
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and RAM
+      description: For example "Windows 11, 32 GB".
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have not attached unpublished images, results or data.
+          required: true
+        - label: I checked the Troubleshooting page of the User Guide.
