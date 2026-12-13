@@ -6,7 +6,7 @@ repository*.
 
 ## HTQP
 
-> Hamza Turkistani. HTQP: High-Throughput, QuPath-based image analysis, version 1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25105291
+> Hamza T. HTQP: High-Throughput, QuPath-based image analysis, version 1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.25105291
 
 The release you used is recorded in every output (the *Release* row; [Outputs](outputs.md#provenance)), so you can
 always find which version made a result.
@@ -53,7 +53,7 @@ Run info (in the plate workbook) holds what a methods section needs: the analysi
 setting and threshold, the analysis region, edge correction and any Advanced setting changed from its default. A
 template:
 
-> Images were analysed with HTQP version 1.0.0 (Hamza Turkistani, 2026; https://doi.org/10.5281/zenodo.25105291) in QuPath 0.7.0
+> Images were analysed with HTQP version 1.0.0 (Hamza T., 2026; https://doi.org/10.5281/zenodo.25105291) in QuPath <version used, e.g. 0.7.1>
 > (Bankhead et al. 2017). Nuclei were detected with <the watershed cell detection / StarDist (Schmidt et al. 2018)>
 > on the <channel> channel (<key settings from Run info>). A nucleus was called positive for <marker> when its
 > mean nuclear intensity exceeded <threshold>.

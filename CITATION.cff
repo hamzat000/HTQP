@@ -3,20 +3,20 @@ message: "If you use HTQP, please cite it as below, and cite QuPath (and StarDis
 type: software
 title: "HTQP: High-Throughput, QuPath-based image analysis"
 abstract: >-
-  HTQP runs inside QuPath 0.7.0 to batch-analyse fluorescence and colour cell images, especially multi-well plates.
+  HTQP runs inside QuPath 0.7.1 to batch-analyse fluorescence and colour cell images, especially multi-well plates.
   It detects nuclei using watershed, StarDist, or imported label masks. The tool counts cells, scores graded
   positivity and two-marker combinations, gates proliferation markers, and tracks colonies. It outputs a results
   table, plate workbook with edge correction, condition statistics, outlier flags, focus and saturation checks, QC
   images, and per-cell text and FCS files.
 authors:
-  - family-names: "Turkistani"
+  - family-names: "T."
     given-names: "Hamza"
     orcid: "https://orcid.org/0009-0000-0445-3865"
 version: "1.0.0"
 date-released: "2026-12-12"
 doi: "10.5281/zenodo.25105291"
 license: MIT
-url: "https://github.com/hamzaturkistani/HTQP"
+url: "https://github.com/hamzat000/HTQP"
 keywords:
   - microscopy
   - image analysis

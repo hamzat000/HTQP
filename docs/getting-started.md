@@ -10,13 +10,13 @@ Setup. More detail: [Installing](install.md).
 ## 1. Download and install
 
 1. Download `HTQP_v1.0.0.exe`, `SHA256SUMS.txt` and `HTQP-demo-synthetic-plates.zip` from the releases page
-   ([https://github.com/hamzaturkistani/HTQP/releases](https://github.com/hamzaturkistani/HTQP/releases)).
+   ([https://github.com/hamzat000/HTQP/releases](https://github.com/hamzat000/HTQP/releases)).
 2. Verify the file in the download folder. Use PowerShell to run `Get-FileHash .\HTQP_v1.0.0.exe -Algorithm
    SHA256` and ensure the hash matches `SHA256SUMS.txt`, ignoring case
    ([details](install.md#1-download-and-check-the-program-file)).
 3. Run `HTQP_v1.0.0.exe`. Windows may warn you because the file is not code-signed
    ([Troubleshooting](troubleshooting.md)).
-4. Click **First-Time Setup** once. This installs QuPath 0.7.0 if needed (its installer opens; accept the defaults),
+4. Click **First-Time Setup** once. This installs QuPath 0.7.1 if needed (its installer opens; accept the defaults),
    the StarDist extension and model, and a Desktop shortcut.
 
 ## 2. The demo data
@@ -80,7 +80,7 @@ Compare your results with `truth.json`. Its wells add up to 1,800 nuclei and 674
 totals as the HTQP results table. Counts agree image by image for every well and field. This shows that HTQP
 computes what it says, not that it is right on your images.
 
-Pictures of these outputs are on the project page, [https://github.com/hamzaturkistani/HTQP](https://github.com/hamzaturkistani/HTQP).
+Pictures of these outputs are on the project page, [https://github.com/hamzat000/HTQP](https://github.com/hamzat000/HTQP).
 
 ## 5. Your own images: three checks
 
@@ -97,7 +97,7 @@ Pictures of these outputs are on the project page, [https://github.com/hamzaturk
   real exports are read correctly.
 - [Running an analysis](running.md), [Analysis modes](analysis-modes.md), [Detection engines](detection-engines.md),
   [Outputs](outputs.md), [unattended runs](headless.md).
-- [Troubleshooting](troubleshooting.md), and questions at [https://github.com/hamzaturkistani/HTQP/issues](https://github.com/hamzaturkistani/HTQP/issues). Never attach unpublished
+- [Troubleshooting](troubleshooting.md), and questions at [https://github.com/hamzat000/HTQP/issues](https://github.com/hamzat000/HTQP/issues). Never attach unpublished
   images.
 
 Colony tracking is not in the demo download

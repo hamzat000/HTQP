@@ -13,7 +13,7 @@ any unsigned program. What helps:
 
 - Verify the file's SHA-256 ([below](#checking-the-download)) to confirm it is the published version.
 - Ask your IT department to allow that exact file. Provide them with the name, SHA-256, the release page
-  (https://github.com/hamzaturkistani/HTQP/releases), and the Zenodo record ([DOI 10.5281/zenodo.25105291](https://doi.org/10.5281/zenodo.25105291)).
+  (https://github.com/hamzat000/HTQP/releases), and the Zenodo record ([DOI 10.5281/zenodo.25105291](https://doi.org/10.5281/zenodo.25105291)).
 - Report any antivirus flags of the published file to the vendor as a false positive.
 - For IT: the program unpacks its analysis script (a compiled `.jar` file with a small loader script) to
   `%LOCALAPPDATA%\HTQP\`, verifies the `.jar` against a built-in SHA-256, and starts QuPath. It connects to the
@@ -39,11 +39,14 @@ $expected = ((Get-Content .\SHA256SUMS.txt | Select-String 'HTQP_v1.0.0.exe').Li
 
 `True` means the file is exactly the published one. `False`: delete it and download it again from the release page.
 
-## "QuPath 0.7.x not found"
+## "QuPath 0.7.1 or a later 0.7.x not found"
 
 Click **First-Time Setup**. If the QuPath installer was cancelled or failed, run setup again. If your network blocks
-the download, install QuPath 0.7.0 from https://qupath.github.io (its usual install locations are found
+the download, install QuPath 0.7.1 from https://qupath.github.io (its usual install locations are found
 automatically), then click **First-Time Setup** once more for the StarDist files and the shortcut.
+
+If only QuPath 0.7.0 is installed, the status reads "QuPath 0.7.0 was found, but this HTQP needs QuPath 0.7.1 or a
+later 0.7.x." First-Time Setup then installs 0.7.1 beside it and leaves 0.7.0 alone.
 
 ## Memory
 
@@ -106,6 +109,6 @@ preset or a [custom pattern](file-naming.md#custom-patterns).
 3. Check the Image QC verdicts: blurred or saturated images give unreliable numbers.
 4. Search the run log for `WARNING` and `NOTE`.
 
-If you think HTQP is at fault, report it at [https://github.com/hamzaturkistani/HTQP/issues](https://github.com/hamzaturkistani/HTQP/issues) with the HTQP version, the analysis settings
+If you think HTQP is at fault, report it at [https://github.com/hamzat000/HTQP/issues](https://github.com/hamzat000/HTQP/issues) with the HTQP version, the analysis settings
 (`analysisConfig_*.json`) and the run log. **Never attach unpublished images or data**; describe them, or share a
 synthetic or public example that shows the problem.

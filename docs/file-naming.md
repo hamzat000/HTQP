@@ -83,7 +83,7 @@ the well is B03 (plate `D1__Plate1`), not D01.
 **Experimental** means the preset is not yet confirmed on real exports. All non-EVOS presets are experimental; their
 file names come from the vendors' documentation. These presets always open the File naming window, and the run log
 reminds you to check the *Plate*, *Well* and *Field* columns. To confirm or correct one, report its real file names
-(names only, never images) at [https://github.com/hamzaturkistani/HTQP/issues](https://github.com/hamzaturkistani/HTQP/issues).
+(names only, never images) at [https://github.com/hamzat000/HTQP/issues](https://github.com/hamzat000/HTQP/issues).
 
 Notes:
 

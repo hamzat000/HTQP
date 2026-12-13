@@ -4,9 +4,9 @@
 
 - **Windows 10 or 11**: You need a 64-bit system (tested on Windows 11). HTQP uses the built-in .NET Framework, so
   you do not need to install anything manually.
-- **QuPath 0.7.0**: First-Time Setup installs this automatically if it is missing. If you have QuPath 0.7.x, the
-  program uses it as is. Older versions (for example 0.4 or 0.5) can remain on your system as HTQP does not use
-  them.
+- **QuPath 0.7.1**: First-Time Setup installs this automatically if it is missing. If you have QuPath 0.7.1 or a
+  later 0.7 version, the program uses it as is. Older versions (for example 0.5 or 0.7.0) can remain on your system
+  as HTQP does not use them.
 - **Memory (RAM)**: 8 GB runs ordinary images; 16 GB or more is recommended for stitched whole-well images (around
   100 megapixels each). HTQP runs as many images as your memory allows
   ([Troubleshooting](troubleshooting.md#memory)).
@@ -17,7 +17,7 @@
 ## 1. Download and check the program file
 
 1. Download `HTQP_v1.0.0.exe` and `SHA256SUMS.txt` from the releases page,
-   [https://github.com/hamzaturkistani/HTQP/releases](https://github.com/hamzaturkistani/HTQP/releases). These files are also archived on Zenodo at [DOI
+   [https://github.com/hamzat000/HTQP/releases](https://github.com/hamzat000/HTQP/releases). These files are also archived on Zenodo at [DOI
    10.5281/zenodo.25105291](https://doi.org/10.5281/zenodo.25105291).
 2. Check that the download is complete and unchanged. In PowerShell, in the download folder:
 
@@ -47,9 +47,10 @@ Start `HTQP_v1.0.0.exe`. Its window has four buttons:
 
 Click **First-Time Setup**. It:
 
-1. **Installs QuPath 0.7.0 if no QuPath 0.7.x is found.** HTQP downloads `QuPath-v0.7.0-Windows.msi` (about 270 MB)
-   from the QuPath GitHub release. It runs the installer only if the file size and SHA-256 fingerprint match the
-   built-in values. If the check fails, the file is deleted and nothing runs. Otherwise, follow the installer steps.
+1. **Installs QuPath 0.7.1 if no QuPath 0.7.1 or later 0.7 version is found.** HTQP downloads
+   `QuPath-v0.7.1-Windows.msi` (about 270 MB) from the QuPath GitHub release. It runs the installer only if the file
+   size and SHA-256 fingerprint match the built-in values. If the check fails, the file is deleted and nothing runs.
+   Otherwise, follow the installer steps.
 2. **Installs the StarDist extension and its nucleus model** in `%USERPROFILE%\QuPath\v0.7\extensions\` and
    `%USERPROFILE%\QuPath\stardist-models\`. If an extension already exists, it remains unchanged to prevent QuPath
    from loading two copies.
@@ -81,19 +82,19 @@ images ([Outputs](outputs.md)).
 
 ## The program contains the analysis script
 
-The executable contains the compiled analysis script for QuPath 0.7, the guide, the licence, third-party notices,
+The executable contains the compiled analysis script for QuPath 0.7.1, the guide, the licence, third-party notices,
 and the StarDist extension and model. Each run unpacks the compiled script (a `.jar` file) to
 `%LOCALAPPDATA%\HTQP\<version>\` and verifies its SHA-256 fingerprint against a built-in value. The program will not
 run if the script is damaged or changed; you must download the file again. The script is covered by the same MIT
 licence as the program. Only the executable is provided; the script source is not published.
 
 Compiling makes the analysis start faster.
-You must use QuPath 0.7.x; with another version it stops with a message saying so.
+You must use QuPath 0.7.1 or a later 0.7 version; with another version it stops with a message saying so.
 
 ## Updating
 
 Download the new program file, verify it as in step 1, and delete the old version. Run First-Time Setup once if the
-release notes ([CHANGELOG](https://github.com/hamzaturkistani/HTQP/blob/main/CHANGELOG.md)) ask for it. Saved configurations from earlier
+release notes ([CHANGELOG](https://github.com/hamzat000/HTQP/blob/main/CHANGELOG.md)) ask for it. Saved configurations from earlier
 versions keep working.
 
 ## Removing HTQP

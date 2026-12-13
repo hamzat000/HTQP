@@ -26,12 +26,12 @@ version of the analysis script inside the program file. They correspond as follo
 
 ## [1.0.0] - 2026-12-12
 
-The first public release: one Windows program file, `HTQP_v1.0.0.exe`, for QuPath 0.7.0.
+The first public release: one Windows program file, `HTQP_v1.0.0.exe`, for QuPath 0.7.1.
 
 ### Added
 
 - **Program file and setup.** A single Windows executable includes the analysis script (checked by SHA-256 before
-  every run), the StarDist extension and model, and the User Guide. First-Time Setup installs QuPath 0.7.0 if
+  every run), the StarDist extension and model, and the User Guide. First-Time Setup installs QuPath 0.7.1 if
   missing, StarDist, and a Desktop shortcut. It includes Memory and C2 settings and automatic retry after Java
   crashes. HTQP uses the MIT License; source code is not published.
 - **Guided setup.** Windows with Back, Continue, and Cancel buttons appear before analysis. An **Advanced…** button
@@ -69,6 +69,7 @@ The first public release: one Windows program file, `HTQP_v1.0.0.exe`, for QuPat
 ### Known limitations
 
 - This program runs on Windows only.
+- The program file needs QuPath 0.7.1 or a later 0.7 version; QuPath 0.7.0 is not used.
 - For z-stacks or time series in one file, the program analyses only the first z-plane and time point. It provides a
   warning listing these images. Separate files for one well at different z-planes, time points, or read steps are
   analysed as separate images, with one grid per step. Channel files of one well read by a preset that does not join
@@ -81,4 +82,4 @@ The first public release: one Windows program file, `HTQP_v1.0.0.exe`, for QuPat
   of different origin are counted as one. A link marked `high` is right 88-98% on simulated time courses. Check your
   time-lapse and QC images.
 
-[1.0.0]: https://github.com/hamzaturkistani/HTQP/releases/tag/v1.0.0
+[1.0.0]: https://github.com/hamzat000/HTQP/releases/tag/v1.0.0

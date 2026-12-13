@@ -136,8 +136,8 @@ The mask folder defaults to `labels` inside the image folder.
 *Export nucleus label masks* saves `labelMasks\<image sub-folder>\<stem>[_scene<N>][_<channel>]_labels.tif` and a
 manifest to the results folder. The masks are 16-bit and Deflate-compressed (24-bit packed RGB with `"encoding":
 "rgb24"` above 65,535 nuclei). The manifest includes `engine` (`htqp-watershed` or `htqp-stardist`),
-`engine_version` (HTQP version and release), and `params` (detection settings). Masks with up to 65,535 nuclei
-import again unchanged.
+`engine_version` (HTQP version and release, and the QuPath version that ran), and `params` (detection settings).
+Masks with up to 65,535 nuclei import again unchanged.
 
 ## Version policy
 

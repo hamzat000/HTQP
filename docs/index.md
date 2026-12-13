@@ -1,7 +1,7 @@
 # HTQP User Guide
 
 HTQP (High-Throughput, QuPath-based image analysis) 1.0.0 is a batch-analysis tool for microscopy images of
-cells, especially well plates. It runs inside QuPath 0.7.0 (free, open-source image-analysis software) and is
+cells, especially well plates. It runs inside QuPath 0.7.1 (free, open-source image-analysis software) and is
 started from one Windows program file, `HTQP_v1.0.0.exe`. After you complete the setup windows, the program
 finds and measures nuclei in every image of a folder. It generates a results table, a plate-layout workbook, QC
 images, and optional per-cell files.
@@ -52,4 +52,4 @@ New to HTQP? Start with [Getting started](getting-started.md).
 - Colony tracking follows position: single cells that move between distant days are not followed reliably, and
   colonies that grow into each other count as one from then on ([Analysis modes](analysis-modes.md#limits)).
 - Check results against the QC images, at least the first time you use a setting on a new kind of image. Report
-  problems at [https://github.com/hamzaturkistani/HTQP/issues](https://github.com/hamzaturkistani/HTQP/issues).
+  problems at [https://github.com/hamzat000/HTQP/issues](https://github.com/hamzat000/HTQP/issues).

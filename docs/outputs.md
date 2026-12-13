@@ -38,7 +38,7 @@ Every result file records what made it:
 | Run timestamp | `20270115_143002` | The start time of the run |
 
 The results table ends with these rows, then the line *Check results against the QC images; report problems at
-[https://github.com/hamzaturkistani/HTQP/issues](https://github.com/hamzaturkistani/HTQP/issues)*. The same information appears in the Run info sheet, colony files, Image QC file,
+[https://github.com/hamzat000/HTQP/issues](https://github.com/hamzat000/HTQP/issues)*. The same information appears in the Run info sheet, colony files, Image QC file,
 FCS keywords, and label-mask manifests. No person's name is included in the outputs.
 
 ## The results table
@@ -178,7 +178,7 @@ channel: 0 = negative, 1 = positive (or 1, 2, 3 for the intensity levels).
 | FCS keyword | Value |
 |---|---|
 | `$FIL`, `$SRC` | The image name |
-| `$CYT` | `QuPath 0.7.0 (<engine>)` |
+| `$CYT` | `QuPath <version> (<engine>)`, the QuPath version that ran |
 | `$DATE`, `$BTIM` | Date (`dd-MMM-yyyy`) and time written |
 | `$WELLID` | Well, such as `B03` (placed images only) |
 | `$PLATEID` | Plate (placed images only) |

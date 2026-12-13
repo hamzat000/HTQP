@@ -329,9 +329,9 @@ The method itself is from Crete-Roffet et al. 2007 (section 6).
 
 ## 5. QuPath (not bundled)
 
-HTQP runs inside QuPath 0.7.0. QuPath is free, open-source software by the QuPath developers under the GPL-3.0
+HTQP runs inside QuPath 0.7.1. QuPath is free, open-source software by the QuPath developers under the GPL-3.0
 licence (https://qupath.github.io). HTQP does **not** include QuPath. During First-Time Setup, the program downloads
-the official `QuPath-v0.7.0-Windows.msi` from the QuPath GitHub release. It verifies the size and SHA-256 before
+the official `QuPath-v0.7.1-Windows.msi` from the QuPath GitHub release. It verifies the size and SHA-256 before
 running the installer. You install QuPath under its own licence. QuPath includes components like Bio-Formats and
 ImageJ under separate licences.
 
