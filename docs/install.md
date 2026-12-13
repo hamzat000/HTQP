@@ -87,7 +87,7 @@ and the StarDist extension and model. Each run unpacks the compiled script (a `.
 run if the script is damaged or changed; you must download the file again. The script is covered by the same MIT
 licence as the program. Only the executable is provided; the script source is not published.
 
-Compiling makes the analysis start faster and discourages casual editing. It is not secret, as it can be decompiled.
+Compiling makes the analysis start faster.
 You must use QuPath 0.7.x; with another version it stops with a message saying so.
 
 ## Updating
